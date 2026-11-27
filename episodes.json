@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "title": "Production WhatsApp AI Bot Architecture Blueprint",
+    "description": "Key engineering patterns for building high-scale WhatsApp AI agents: debouncing staccato messages, typing indicators, Opus voice note compression under 512KB, and avoiding liability traps.",
+    "pub_date": "Fri, 27 Nov 2026 07:52:31 GMT",
+    "filename": "whatsapp_ai_bot_podcast_episode.mp3",
+    "file_size": "2613960",
+    "duration": "2:43",
+    "guid": "https://vigneshknv.github.io/podcast-feed/episodes/whatsapp_ai_bot_podcast_episode.mp3"
+  }
+]

@@ -3,9 +3,9 @@
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
      xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Vignesh Podcast Feed</title>
+    <title>My Podcast</title>
     <link>https://vigneshknv.github.io/podcast-feed</link>
-    <description>Personalized AI-generated podcasts.</description>
+    <description>A personalized AI-generated podcast.</description>
     <language>en</language>
     <atom:link href="https://vigneshknv.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
     
@@ -13,18 +13,30 @@
     <!-- Show artwork -->
     <image>
       <url>https://vigneshknv.github.io/podcast-feed/cover-art.png</url>
-      <title>Vignesh Podcast Feed</title>
+      <title>My Podcast</title>
       <link>https://vigneshknv.github.io/podcast-feed</link>
     </image>
     <itunes:image href="https://vigneshknv.github.io/podcast-feed/cover-art.png"/>
 
     <!-- Podcast player metadata -->
-    <itunes:author>Vignesh Podcast Feed</itunes:author>
-    <itunes:summary>Personalized AI-generated podcasts.</itunes:summary>
+    <itunes:author>My Podcast</itunes:author>
+    <itunes:summary>A personalized AI-generated podcast.</itunes:summary>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    
+    <item>
+      <title>Production WhatsApp AI Bot Architecture Blueprint</title>
+      <description>Key engineering patterns for building high-scale WhatsApp AI agents: debouncing staccato messages, typing indicators, Opus voice note compression under 512KB, and avoiding liability traps.</description>
+      <pubDate>Fri, 27 Nov 2026 07:52:31 GMT</pubDate>
+      <enclosure url="https://vigneshknv.github.io/podcast-feed/episodes/whatsapp_ai_bot_podcast_episode.mp3"
+                 length="2613960"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://vigneshknv.github.io/podcast-feed/episodes/whatsapp_ai_bot_podcast_episode.mp3</guid>
+      <itunes:duration>2:43</itunes:duration>
+      <itunes:summary>Key engineering patterns for building high-scale WhatsApp AI agents: debouncing staccato messages, typing indicators, Opus voice note compression under 512KB, and avoiding liability traps.</itunes:summary>
+    </item>
     
   </channel>
 </rss>
